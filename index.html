@@ -183,7 +183,12 @@
                         </div>
                         <div class="form-group">
                             <label for="product-name">产品名字</label>
-                            <input type="text" id="product-name" placeholder="例如：多肉专用土 x 2" required>
+                            <select id="product-name" required>
+                                <option value="" disabled selected>请选择想要购买的产品</option>
+                                <option value="多肉专用土 (极致排水)">多肉专用土 (极致排水)</option>
+                                <option value="观叶植物土 (模拟雨林)">观叶植物土 (模拟雨林)</option>
+                                <option value="兰花植料 (特选树皮)">兰花植料 (特选树皮)</option>
+                            </select>
                         </div>
                         <div class="form-group">
                             <label for="payment-method">付款方式</label>
